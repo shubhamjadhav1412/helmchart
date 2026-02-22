@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  flaskmysql:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-02-22T14:00:08.971593668Z"
+    description: A Helm chart for Kubernetes
+    digest: 0299d401c2e2afb5f7992290408b9fe0833514b4f92a7794ec463a140c0c8fcc
+    name: flaskmysql
+    type: application
+    urls:
+    - https://github.com/shubhamjadhav1412/helmchart.git/flaskmysql-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-02-22T14:00:08.969849252Z"
